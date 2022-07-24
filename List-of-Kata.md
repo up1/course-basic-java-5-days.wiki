@@ -1,4 +1,4 @@
-## Prime Factor
+## 1. Prime Factor
 
 PrimeFactor
 ```
@@ -14,7 +14,24 @@ Input    Output
 12	 2, 2, 3
 15	 3, 5  
 ```
-## Sorting
+
+## 2. Find best and second runners from Marathon running
+```
+Name     Time (minutes)
+Elena      341
+Thomas     273
+Hamilton   278
+Emma       275
+John       243
+James      334
+Jane       412
+Emily      393
+Daniel     299
+Neda       343
+Kate       265 
+```
+
+## 3. Sorting
 
 ```
 Input    Output
