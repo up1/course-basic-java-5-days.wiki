@@ -1,3 +1,5 @@
+## Java Stream wotkshop
+* https://github.com/up1/demo-java-20250922
 
 ## Spring Resources
 * [Spring Boot](https://spring.io/projects/spring-boot)
